@@ -9,4 +9,4 @@ globs = ["**/*.html"]
 fallthrough = true
 
 [vars]
-RADAR_ADDRESS = ""
+RADAR_ADDRESS = "0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b"

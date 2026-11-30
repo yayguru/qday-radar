@@ -1,7 +1,8 @@
 {
   "network": "qorechain-diana",
   "evmChainId": 9800,
-  "QDayRadar": "pending: deploy with `npm run ops -- deploy` after the faucet",
+  "QDayRadar": "0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b",
   "deployer": "0xD0FaB2667Be5B435c1D7Ea7010658a3621153d53",
-  "deployerNative": "qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m"
+  "deployerNative": "qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m",
+  "at": "2026-11-30T09:33:45.710Z"
 }

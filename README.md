@@ -73,7 +73,19 @@ The PQC precompile is replaced by a mock with `vm.etch` in Foundry; on testnet t
 
 ## Testnet addresses
 
-See [`deployments/testnet.json`](deployments/testnet.json): QDayRadar contract and the operator/attester account.
+Live app: **https://qday-radar.merjkerm.workers.dev**
+
+Network: QoreChain testnet `qorechain-diana` (EVM chain id 9800). In [the explorer](https://explore.qore.network/), switch to **Testnet**.
+
+| What | Address / hash | Explorer |
+|---|---|---|
+| QDayRadar | `0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b` | [contract](https://explore.qore.network/address/0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b) |
+| Deployer / attester | `0xD0FaB2667Be5B435c1D7Ea7010658a3621153d53` (`qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m`) | [EVM](https://explore.qore.network/address/0xD0FaB2667Be5B435c1D7Ea7010658a3621153d53) · [qor1](https://explore.qore.network/address/qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m) |
+| Hybrid-signed window (before deploy) | `503EE3E9798814CAE509B32342C0768B31C5AD1DB00DFB0939060557F6DD8FBA` | [tx](https://explore.qore.network/tx/503EE3E9798814CAE509B32342C0768B31C5AD1DB00DFB0939060557F6DD8FBA) |
+| Contract create | `0x19fd82a4fd385a35c6f3648a321085de0feb0a589eea38c9f45d6dda3b846300` | [tx](https://explore.qore.network/tx/0x19fd82a4fd385a35c6f3648a321085de0feb0a589eea38c9f45d6dda3b846300) |
+| attestScan (vitalik.eth) | `0x14f41eb7fb11716807742308a54a7994921f794901eae76daf4f573f53704934` | [tx](https://explore.qore.network/tx/0x14f41eb7fb11716807742308a54a7994921f794901eae76daf4f573f53704934) |
+
+Full record: [`deployments/testnet.json`](deployments/testnet.json) and [`submission/testnet-proof.md`](submission/testnet-proof.md).
 
 ## Limits (honest)
 

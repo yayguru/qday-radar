@@ -6,11 +6,11 @@
 **Repo:** https://github.com/yayguru/qday-radar (Apache-2.0)
 **Live app:** https://qday-radar.merjkerm.workers.dev
 **Cover image (16:9, required ≥1200×675):** `submission/cover-16x9.png` (1280×720). Old `featured.png` is 1200×630 = not 16:9, don't use it.
-**Video (≤3 min):** <link after upload>
-**Testnet contract (qorechain-diana, chain 9800):** QDayRadar `<fill in from deployments/testnet.json after deploy>`
-**Hybrid-signed tx (EVM window open):** `<tx hash from npm run ops -- deploy output>`
+**Video (≤3 min):** local file (not uploaded): `/workspace/night-builds/video/qd-testnet-2026-11-30.mp4` (49s, 1280×720). Upload this on the project page.
+**Testnet contract (qorechain-diana, chain 9800):** QDayRadar `0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b` — https://explore.qore.network/address/0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b (switch explorer to Testnet)
+**Hybrid-signed tx (EVM window open):** `503EE3E9798814CAE509B32342C0768B31C5AD1DB00DFB0939060557F6DD8FBA` — https://explore.qore.network/tx/503EE3E9798814CAE509B32342C0768B31C5AD1DB00DFB0939060557F6DD8FBA
 **Deployer / attester:** 0xD0FaB2667Be5B435c1D7Ea7010658a3621153d53 (qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m)
-**QoreX testnet address:** <your QoreX address>
+**QoreX testnet address:** operator/attester `qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m` (same account as `0xD0FaB2667Be5B435c1D7Ea7010658a3621153d53`). Paste your own QoreX address if you connect a personal wallet in the form.
 
 ## Description (paste)
 
@@ -53,13 +53,13 @@ create-qorechain-dapp · @qorechain/sdk · @qorechain/evm · QoreX (EIP-6963) ·
 
 ## Testnet address field (qor1…)
 
-qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m (deployer/attester). After deploy also add the contract from `submission/testnet-proof.md`.
+qor16ratyenmuk6rtswhafcpqev2xcs3202n9wsw3m (deployer/attester) and contract 0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b. Proof: `submission/testnet-proof.md`.
 
 ## Checklist
 - [x] Public repo, Apache-2.0, README
 - [x] create-qorechain-dapp scaffold
 - [x] QoreX integration (EIP-6963 detect + account + PQC status)
-- [ ] Deployed on testnet: blocked on test QOR. After faucet: `bash scripts/after-faucet.sh` (one command, testnet only)
-- [ ] ≥1 hybrid-signed transaction (comes with the deploy)
+- [x] Deployed on testnet: QDayRadar `0xd2517279D60AF0A317059345cAF3E12D2aFbEd6b` (qorechain-diana, chain 9800)
+- [x] ≥1 hybrid-signed transaction: `503EE3E9798814CAE509B32342C0768B31C5AD1DB00DFB0939060557F6DD8FBA`
 - [x] Cover image 16:9 (`submission/cover-16x9.png`)
-- [ ] Video ≤ 3 min
+- [ ] Video ≤ 3 min (local re-record after deploy; OPDE uploads on the project page)
